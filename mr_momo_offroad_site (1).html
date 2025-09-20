@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr. Momo Off-Road</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+    header {
+      background: #111;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 { color: #39ff14; margin: 0; }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #39ff14; }
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .hero {
+      background: url('hero.jpg') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      color: #39ff14;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: #39ff14;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover { background: #2ecc71; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #111;
+      padding: 2rem;
+      border-radius: 10px;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+    footer a { color: #39ff14; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👻 Mr. Momo</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#tours">Tours</a>
+      <a href="#mods">Car Mods</a>
+      <a href="#merch">Merch</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking">Booking</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Adventure Beyond the Road</h2>
+    <p>Explore El Nido’s hidden trails, rivers, and heritage sites</p>
+    <a href="#booking" class="btn">Book Your Tour</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Mr. Momo Off-Road is where thrill, culture, and nature collide. Guided by our ghost mascot, we bring you unforgettable adventures across trails, rivers, caves, and waterfalls.</p>
+  </section>
+
+  <section id="tours">
+    <h2>Our Tours</h2>
+    <div class="grid">
+      <div class="card">🚙 <h3>4x4 Off-Road Tours</h3><p>Cross mountains, rivers, and rugged trails with fearless fun.</p></div>
+      <div class="card">🌊 <h3>Eco-River Cruise</h3><p>Discover mangroves by day and magical fireflies by night.</p></div>
+      <div class="card">🏞 <h3>Heritage Trails</h3><p>Visit Sibaltan, Ille Cave, and cultural heritage landmarks.</p></div>
+      <div class="card">🌅 <h3>Sunset Rides</h3><p>End your day with Palawan’s breathtaking golden hour.</p></div>
+    </div>
+  </section>
+
+  <section id="mods">
+    <h2>Car Modification Services</h2>
+    <p>Customize your ride with off-road upgrades, decals, accessories, and more.</p>
+    <a href="#contact" class="btn">Inquire Now</a>
+  </section>
+
+  <section id="merch">
+    <h2>Merchandise</h2>
+    <div class="grid">
+      <div class="card">👕 T-Shirts & Polos</div>
+      <div class="card">🎒 Bags & Caps</div>
+      <div class="card">☕ Tumblers & Coasters</div>
+      <div class="card">🔑 Keychains & Stickers</div>
+    </div>
+    <a href="#contact" class="btn">Shop Now</a>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Photos and memories from our tours and adventures.</p>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Tour</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required><br><br>
+      <input type="email" placeholder="Email" required><br><br>
+      <input type="tel" placeholder="Contact Number" required><br><br>
+      <input type="number" placeholder="Number of Guests" min="1" required><br><br>
+      <input type="date" required><br><br>
+      <textarea placeholder="Special Requests"></textarea><br><br>
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 El Nido, Palawan<br>
+       📞 0951-814-6969<br>
+       ✉️ mrmomooffroad@gmail.com<br>
+       🌐 <a href="https://mrmomooffroad.mystrikingly.com/" target="_blank">mrmomooffroad.mystrikingly.com</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Mr. Momo Off-Road | Designed for adventure</p>
+  </footer>
+</body>
+</html>
